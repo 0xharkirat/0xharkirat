@@ -46,7 +46,7 @@
 - [herdr_mobile](https://github.com/0xharkirat/herdr_mobile "Dart · pushed 2026-10-31") - Phone client for herdr-core: see your coding agents and answer them. Pairs by QR code over plain SSH
 - [aca-jobs-locally](https://github.com/0xharkirat/aca-jobs-locally "C# · pushed 2026-09-25") - Test Azure Container Apps jobs locally: Aspire + .NET Web API + Blazor + SQL Server, with the job running in Docker at its Azure CPU and memory limits
 - [adamcogan.com](https://github.com/0xharkirat/adamcogan.com "MDX · pushed 2026-08-06") - Adam Cogan's blog, migrated from WordPress to TinaCMS + Astro - [site](https://adamcogan.vercel.app)
-- [dither-portrait](https://github.com/0xharkirat/dither-portrait "Python · 3★ · pushed 2026-07-29") `v1.0.1` - Turn a photo into an animated dithered SVG for your GitHub profile README
+- [dither-portrait](https://github.com/0xharkirat/dither-portrait "Python · 4★ · pushed 2026-07-29") `v1.0.1` - Turn a photo into an animated dithered SVG for your GitHub profile README
 - [act_gui](https://github.com/0xharkirat/act_gui "pushed 2026-07-26") - Run GitHub Actions locally on macOS through nektos/act, in GitHub's visual language
 - [dart_autogui](https://github.com/0xharkirat/dart_autogui "Dart · pushed 2026-07-10") - Dart version of pyautogui. FFI in C
 - [tinacms-fumadocs-pkg](https://github.com/0xharkirat/tinacms-fumadocs-pkg "TypeScript · 1★ · pushed 2026-06-25") - TinaCMS visual-editing adapter for Fumadocs (Next.js App Router)
