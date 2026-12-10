@@ -28,6 +28,8 @@
 </tr>
 </table>
 
+[![0xharkirat's GitHub stats](https://gitstats.ssw.com.au/api?username=0xharkirat&theme=dark)](https://github.com/SSWConsulting/SSW.GitHub.Profile.Stats)
+
 ## 🛠️ Featured work
 
 - [open-obsbot-remote](https://github.com/0xharkirat/open-obsbot-remote) `v2.5.0` - Control multiple OBSBOT cameras from a phone, browser, or Mac on your local network
