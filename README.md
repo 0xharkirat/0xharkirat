@@ -28,7 +28,7 @@
 </tr>
 </table>
 
-[![0xharkirat's GitHub stats](https://gitstats.ssw.com.au/api?username=0xharkirat&theme=dark)](https://github.com/SSWConsulting/SSW.GitHub.Profile.Stats)
+[![0xharkirat's GitHub stats](https://github-stats-extended.vercel.app/api?username=0xharkirat&theme=dark)](https://github.com/stats-organization/github-stats-extended)
 
 ## 🛠️ Featured work
 
