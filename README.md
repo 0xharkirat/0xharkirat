@@ -43,6 +43,7 @@
 <summary>All projects</summary>
 
 <!-- projects:start -->
+- [ssw-newcastle-office](https://github.com/0xharkirat/ssw-newcastle-office "JavaScript · pushed 2026-12-22") - Pixel-art map of the SSW Newcastle office
 - [beautiful-hark](https://github.com/0xharkirat/beautiful-hark "Astro · pushed 2026-12-20") - Personal website and blog of Hark Singh. 🦙 TinaCMS + 🚀 Astro + ▲ Vercel - [site](https://harksingh.com)
 - [harks-ai-studio](https://github.com/0xharkirat/harks-ai-studio "TypeScript · 2★ · pushed 2026-11-15") - Claude Code skill that makes SSW-style done videos in your own ElevenLabs voice clone, rendered with Remotion
 - [herdr_mobile](https://github.com/0xharkirat/herdr_mobile "Dart · 3★ · pushed 2026-10-31") - Phone client for herdr-core: see your coding agents and answer them. Pairs by QR code over plain SSH
@@ -58,7 +59,6 @@
 - [calmendar](https://github.com/0xharkirat/calmendar "C++ · pushed 2025-05-26") - A calm & clean calendar app - made with Flutter. Original design by @inkko44 (x.com/inkko44) - [site](https://calmendar.web.app)
 - [ui_avatar](https://github.com/0xharkirat/ui_avatar "C++ · pushed 2025-04-13") - A simple and customizable Flutter widget to generate beautiful text-based avatars using initials - [site](https://pub.dev/packages/ui_avatar)
 - [anvaad-py](https://github.com/0xharkirat/anvaad-py "Python · 1★ · pushed 2024-01-02") - Transliteration toolkit for Gurmukhi ASCII to Unicode, romanized and other character sets - [site](https://pypi.org/project/anvaad-py/)
-- [nft-full-resources](https://github.com/0xharkirat/nft-full-resources "Jupyter Notebook · pushed 2021-12-06") - Complete guide to NFTs
 <!-- projects:end -->
 
 More at [read.cv/0xharkirat](https://read.cv/0xharkirat).
@@ -68,12 +68,12 @@ More at [read.cv/0xharkirat](https://read.cv/0xharkirat).
 ## 🌍 Open source contributions
 
 <!-- contributions:start -->
-- [flutter/flutter#172285](https://github.com/flutter/flutter/pull/172285 "merged 2025-07-18") - Adopt Null-Aware Elements in `packages/flutter/lib/src/material`  `181,749★`
-- [microsoft/playwright#40817](https://github.com/microsoft/playwright/pull/40817 "merged 2026-05-15") - feat(agents): add Codex --loop=codex generator  `103,072★`
-- [abhisheknaiidu/awesome-github-profile-readme#1768](https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1768 "merged 2026-09-11") - Add Dither Portrait to Tools  `31,877★`
-- [microsoft/aspire#18149](https://github.com/microsoft/aspire/pull/18149 "merged 2026-06-16") - Reference Microsoft.Data.SqlClient.Extensions.Azure in SqlServer client integrations for Entra ID auth  `6,498★`
-- [flutter/packages#12647](https://github.com/flutter/packages/pull/12647 "merged 2026-09-08") - [camera_web] Fix TypeError when reading the torch capability  `5,361★`
-- [vercel/next-learn#300](https://github.com/vercel/next-learn/pull/300 "merged 2023-10-30") - Fix Starter-example README.md  `4,806★`
+- [flutter/flutter#172285](https://github.com/flutter/flutter/pull/172285 "merged 2025-07-18") - Adopt Null-Aware Elements in `packages/flutter/lib/src/material`  `181,775★`
+- [microsoft/playwright#40817](https://github.com/microsoft/playwright/pull/40817 "merged 2026-05-15") - feat(agents): add Codex --loop=codex generator  `103,163★`
+- [abhisheknaiidu/awesome-github-profile-readme#1768](https://github.com/abhisheknaiidu/awesome-github-profile-readme/pull/1768 "merged 2026-09-11") - Add Dither Portrait to Tools  `31,887★`
+- [microsoft/aspire#18149](https://github.com/microsoft/aspire/pull/18149 "merged 2026-06-16") - Reference Microsoft.Data.SqlClient.Extensions.Azure in SqlServer client integrations for Entra ID auth  `6,500★`
+- [flutter/packages#12647](https://github.com/flutter/packages/pull/12647 "merged 2026-09-08") - [camera_web] Fix TypeError when reading the torch capability  `5,362★`
+- [vercel/next-learn#300](https://github.com/vercel/next-learn/pull/300 "merged 2023-10-30") - Fix Starter-example README.md  `4,807★`
 <!-- contributions:end -->
 
 GSoC '24 with [@CCExtractor](https://github.com/CCExtractor) · [verification letter](https://github.com/user-attachments/assets/b0f4aa85-ab08-4370-9109-88219a76f6aa) 
